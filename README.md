@@ -209,7 +209,7 @@ and data vintage differences. All qualitative conclusions are fully reproduced.
 ## Authors
 
 **Mayank Rathi & Shreya Singla** \
-Department of Economic Sciences, IIT Kanpur
+Department of Economic Sciences, IIT Kanpur \
 *ECO613M — April 2026*
 
 ---
