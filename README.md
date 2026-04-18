@@ -24,11 +24,12 @@ shocks affect India's Financial Stress Index over time.
 ---
 
 ## Structure
+```bash
 ├── data/ # FSI sub-indices, oil prices, VIX, USD/INR
 ├── src/ # Gibbs sampler, IRF computation, plotting
 ├── notebooks/ # Step-by-step walkthrough (01→04)
 └── outputs/ # Figures and saved posteriors
-
+```bash
 
 ## Quickstart
 
